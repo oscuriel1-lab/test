@@ -49,6 +49,10 @@ public class Main {
             System.out.println(" " + alumnoo.getNombre());
         }
 
+        for (int j = 1; j <= 10; j++){
+            System.out.println("Secuencia de números: " + j);
+        }
+
 
     }
 }
